@@ -5,4 +5,4 @@ I want to thank, a random order:
 - Zoran Jambor [@ZoranJambor](https://twitter.com/ZoranJambor): for telling me to transform the [Unlimited Grid Layout Boilerplate](https://github.com/marcolago/UnlimitedGridLayout) in something bigger;
 - Jacopo Moretto [@JacopoMoretto](https://twitter.com/JacopoMoretto): for testing and using the beta in production environment;
 - [Paolo Nicoletti](http://www.int33h.com/test/mi/): for testing and discussing on javascript theories and best practices;
-- Hakim El Hattab [@hakimel](https://twitter.com/hakimel): for building [reveal.js](http://lab.hakim.se/reveal-js/) which is of big inspiration in building my framework.
+- Hakim El Hattab [@hakimel](https://twitter.com/hakimel): for building [reveal.js](http://lab.hakim.se/reveal-js/) that was a great inspiration in building my framework.
