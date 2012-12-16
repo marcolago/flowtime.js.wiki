@@ -1,6 +1,7 @@
-Flowtime.js was designed and coded by me with the support and feedbacks from great people.
+Flowtime.js was designed and coded by me with the support and feedbacks from great people.  
+You can find me on Twitter at [@marcolago](https://twitter.com/marcolago).
 
-In a random order:
+I want to thank, a random order:
 - Zoran Jambor [@ZoranJambor](https://twitter.com/ZoranJambor): for telling me to transform the [Unlimited Grid Layout Boilerplate](https://github.com/marcolago/UnlimitedGridLayout) in something bigger;
 - Jacopo Moretto [@JacopoMoretto](https://twitter.com/JacopoMoretto): for testing and using the beta in production environment;
 - [Paolo Nicoletti](http://www.int33h.com/test/mi/): for testing and discussing on javascript theories and best practices;
