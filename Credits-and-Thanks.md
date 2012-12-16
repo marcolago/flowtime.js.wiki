@@ -1,0 +1,7 @@
+Flowtime.js was designed and coded by me with the support and feedbacks from great people.
+
+In a random order:
+- Zoran Jambor [@ZoranJambor](https://twitter.com/ZoranJambor): for telling me to transform the Unlimited Grid Layout Boilerplate in something bigger;
+- Jacopo Moretto [@JacopoMoretto](https://twitter.com/JacopoMoretto): for testing and using the beta in production environment;
+- [Paolo Nicoletti](http://www.int33h.com/test/mi/): for testing and discussing on javascript theories and best practices;
+- Hakim El Hattab [@hakimel](https://twitter.com/hakimel): for building [reveal.js](http://lab.hakim.se/reveal-js/) which is of big inspiration in building my framework.
