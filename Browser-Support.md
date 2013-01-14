@@ -12,5 +12,5 @@ In **Internet Explorer 8 and below** the frameworks degrades to a native scrolli
 
 ## Touch Devices Support
 
-There are no optimizations for touch devices in the current version.
-Touch controls will come in the next version.
+Current version supports touch swipe gesture in Safari Mobile and Chrome on iOS devices.  
+More support for Android devices will come.
