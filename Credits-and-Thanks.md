@@ -6,3 +6,7 @@ I want to thank, a random order:
 - Jacopo Moretto [@JacopoMoretto](https://twitter.com/JacopoMoretto): for testing and using the beta in production environment;
 - [Paolo Nicoletti](http://www.int33h.com/test/mi/): for testing and discussing on javascript theories and best practices;
 - Hakim El Hattab [@hakimel](https://twitter.com/hakimel): for building [reveal.js](http://lab.hakim.se/reveal-js/) that was a great inspiration in building my framework.
+
+A very special thank to:
+- Gerd Jungbluth and Hanka Schmidt of [Engawa](http://www.engawa.de/) for using Flowtime.js as a slide engine in [SlideCaptain](http://slidecaptain.com/).
+
