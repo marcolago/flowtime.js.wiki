@@ -9,6 +9,7 @@ Here are demos, presentations and sites created using Flowtime.js; if you made a
 * [A Cold Autumn Eve](http://hidden-cliffs-8193.herokuapp.com/story.html)
 * [King Themes](http://king-themes.com/)
 * [Team Taylor Presentation](http://www.atonecreative.com/Project Taylor/)
+* [DigitalOcean Web Server Guide](https://do.damir.tech)
 
 ### No Longer Working
 
