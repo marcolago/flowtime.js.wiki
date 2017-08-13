@@ -1,6 +1,11 @@
 Here are demos, presentations and sites created using Flowtime.js; if you made a thing using this framework, please, add your own link to the list.
 
 * [Flowtime.js Presentation Sample](http://flowtime-js.marcolago.com)
+
+### No Longer Working
+
+* [GoodWaves](http://goodwaves.cc/): the portfolio website of Oskar Żabik
+* [Design Workflows](http://draftingcode.com/design-workflows/): by [Zachary Kain](http://draftingcode.com/)
 * [Efficient web development with MongoDB and Node.js](http://engawa.mongodb-berlin-2013.jit.su/static.html): a presentation by [@gjungb](https://twitter.com/@gjungb) and [@hankasch](https://twitter.com/@hankasch)
 * [The Bill Please](http://www.puffpuffproject.com/thebill.php#/section-1/page-1)
 * [bhtelecom (great parallax showcase)](http://server.com.ba/flow/)
@@ -10,8 +15,3 @@ Here are demos, presentations and sites created using Flowtime.js; if you made a
 * [King Themes](http://king-themes.com/)
 * [Team Taylor Presentation](http://www.atonecreative.com/Project Taylor/)
 * [DigitalOcean Web Server Guide](https://do.damir.tech)
-
-### No Longer Working
-
-* [GoodWaves](http://goodwaves.cc/): the portfolio website of Oskar Żabik
-* [Design Workflows](http://draftingcode.com/design-workflows/): by [Zachary Kain](http://draftingcode.com/)
